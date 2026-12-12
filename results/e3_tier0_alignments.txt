@@ -1,0 +1,66 @@
+=== Query #0 ===
+--- DiCE Gradient ---
+query #0  edits=13  P(bound): 0.035 -> 0.993  second model: 0.990
+original  TGCAATGTATATTCAAATTATTGCTACTGTATTTACCGGGCCTATCG
+counterf  TGCAATGTATATATGACTCCCTGATAAGCCAATTACCGGGCCTATCG
+edits                 ^^^ ^ ^^^  ^  ^^^^ ^               
+FIMO hit                       [-----]                     at 49-56 (p=6.10e-05)
+
+--- DiCE Genetic ---
+query #0  edits=11  P(bound): 0.035 -> 0.521  second model: 0.383
+original  TGCAATGTATATTCAAATTATTGCTACTGTATTTACCGGGCCTATCG
+counterf  TGCAATGTATATAATGGTAAGTGCTACCCTTCTTACCGGGCCTATCG
+edits                 ^^^^^ ^ ^      ^^ ^^               
+FIMO hit                                                   (none)
+
+--- Greedy ---
+query #0  edits=3  P(bound): 0.035 -> 0.959  second model: 0.984
+original  TGCAATGTATATTCAAATTATTGCTACTGTATTTACCGGGCCTATCG
+counterf  TGCAATGTATATTCAAATTATTGATAAGGTATTTACCGGGCCTATCG
+edits                            ^  ^^                   
+FIMO hit                       [-----]                     at 49-56 (p=6.10e-05)
+
+=== Query #1 ===
+--- DiCE Gradient ---
+query #1  edits=12  P(bound): 0.040 -> 0.870  second model: 0.940
+original  TTCTCGGGGGTAGAATTCTTGGGCTCAGGGTCACTTGTTTGGCTTCG
+counterf  TTCTCGGGGGTAAGATAAGACGCCGCCGGGAGACTTGTTTGGCTTCG
+edits                 ^^  ^^^^^ ^ ^ ^   ^^               
+FIMO hit                                                   (none)
+
+--- DiCE Genetic ---
+query #1  edits=14  P(bound): 0.040 -> 0.985  second model: 0.996
+original  TTCTCGGGGGTAGAATTCTTGGGCTCAGGGTCACTTGTTTGGCTTCG
+counterf  TTCTCGGGGGTAAATGATAAGTCCTTCGGTTAGCTTGTTTGGCTTCG
+edits                 ^ ^^^^^^ ^^  ^^  ^ ^^              
+FIMO hit                [-----]                            at 42-49 (p=6.10e-05)
+
+--- Greedy ---
+query #1  edits=3  P(bound): 0.040 -> 0.953  second model: 0.977
+original  TTCTCGGGGGTAGAATTCTTGGGCTCAGGGTCACTTGTTTGGCTTCG
+counterf  TTCTCGGGGGTAGAATTCTTGTGATAAGGGTCACTTGTTTGGCTTCG
+edits                          ^ ^ ^                     
+FIMO hit                       [-----]                     at 49-56 (p=6.10e-05)
+
+=== Query #2 ===
+--- DiCE Gradient ---
+query #2  edits=13  P(bound): 0.027 -> 0.992  second model: 0.986
+original  CCCAGCCAGTGGGGAACCTGGAAAGTAAATCCGGCGAGGAACCTACG
+counterf  CCCAGCCAGTGGGCGCACTGATAAGCTGCGAAGGCGAGGAACCTACG
+edits                  ^^^^   ^^   ^^^^^^^               
+FIMO hit                    [-----]                        at 46-53 (p=6.10e-05)
+
+--- DiCE Genetic ---
+query #2  edits=12  P(bound): 0.027 -> 0.664  second model: 0.440
+original  CCCAGCCAGTGGGGAACCTGGAAAGTAAATCCGGCGAGGAACCTACG
+counterf  CCCAGCCAGTGGTGATATGTGATATCCGATCCCGCGAGGAACCTACG
+edits                 ^  ^^^^^  ^ ^^^^    ^              
+FIMO hit                                                   (none)
+
+--- Greedy ---
+query #2  edits=1  P(bound): 0.027 -> 0.543  second model: 0.467
+original  CCCAGCCAGTGGGGAACCTGGAAAGTAAATCCGGCGAGGAACCTACG
+counterf  CCCAGCCAGTGGGGAACCTGGTAAGTAAATCCGGCGAGGAACCTACG
+edits                          ^                         
+FIMO hit                                                   (none)
+

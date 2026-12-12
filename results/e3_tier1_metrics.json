@@ -1,0 +1,108 @@
+{
+  "tier": 1,
+  "n_queries": 30,
+  "k": 4,
+  "mutable_window": [
+    40,
+    61
+  ],
+  "dice_gradient": {
+    "n_queries": 30,
+    "valid_cf_rate": 0.9833333333333333,
+    "sparsity_edits": {
+      "median": 11.0,
+      "q25": 9.0,
+      "q75": 13.0,
+      "mean": 10.64406779661017
+    },
+    "frac_window_rewritten": 0.5238095238095238,
+    "proximity": 0.8910891089108911,
+    "delta_gc": {
+      "median": -0.01980198019801982,
+      "q25": -0.03960396039603964,
+      "q75": 0.0,
+      "mean": -0.01929854002349387
+    },
+    "diversity_pairwise_hamming": {
+      "median": 9.5,
+      "q25": 8.208333333333332,
+      "q75": 10.5,
+      "mean": 9.35
+    },
+    "motif_creation_rate": 0.423728813559322,
+    "neg_log10_pval_drop": {
+      "median": 0.0,
+      "q25": 0.0,
+      "q75": 5.091601496971981,
+      "mean": 2.2783800267030023
+    },
+    "transferability": 0.7372881355932204,
+    "seconds_per_query": 31.995710043333382
+  },
+  "dice_genetic": {
+    "n_queries": 30,
+    "valid_cf_rate": 1.0,
+    "sparsity_edits": {
+      "median": 13.0,
+      "q25": 12.0,
+      "q75": 13.0,
+      "mean": 12.3
+    },
+    "frac_window_rewritten": 0.6190476190476191,
+    "proximity": 0.8712871287128713,
+    "delta_gc": {
+      "median": -0.00990099009900991,
+      "q25": -0.02970297029702973,
+      "q75": 0.0024752475247524497,
+      "mean": -0.014026402640264021
+    },
+    "diversity_pairwise_hamming": {
+      "median": 13.333333333333334,
+      "q25": 12.166666666666666,
+      "q75": 14.625,
+      "mean": 13.25
+    },
+    "motif_creation_rate": 0.6833333333333333,
+    "neg_log10_pval_drop": {
+      "median": 4.81307173013357,
+      "q25": 1.089126925482568,
+      "q75": 5.8974681561616284,
+      "mean": 4.022233018758035
+    },
+    "transferability": 0.8,
+    "seconds_per_query": 10.275809263333334
+  },
+  "greedy": {
+    "n_queries": 30,
+    "valid_cf_rate": 0.7416666666666667,
+    "sparsity_edits": {
+      "median": 2.0,
+      "q25": 2.0,
+      "q75": 3.0,
+      "mean": 3.0224719101123596
+    },
+    "frac_window_rewritten": 0.09523809523809523,
+    "proximity": 0.9801980198019802,
+    "delta_gc": {
+      "median": 0.0,
+      "q25": -0.009900990099009799,
+      "q75": 0.00990099009900991,
+      "mean": -0.00044498831905662016
+    },
+    "diversity_pairwise_hamming": {
+      "median": 2.5,
+      "q25": 1.5,
+      "q75": 3.0,
+      "mean": 2.7888888888888888
+    },
+    "motif_creation_rate": 0.3707865168539326,
+    "neg_log10_pval_drop": {
+      "median": 0.0,
+      "q25": 0.0,
+      "q75": 4.4773323672654515,
+      "mean": 1.815198932159125
+    },
+    "transferability": 0.48314606741573035,
+    "seconds_per_query": 1.2450674499999876
+  }
+}

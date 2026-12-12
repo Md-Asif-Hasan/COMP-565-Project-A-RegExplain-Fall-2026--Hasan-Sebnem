@@ -1,0 +1,62 @@
+{
+  "edit_attribution_overlap": {
+    "dice_gradient": {
+      "k=5": {
+        "ism": 0.5700000000000001,
+        "deeplift": 0.5283333333333332,
+        "random_control": 0.48166666666666663
+      },
+      "k=10": {
+        "ism": 0.5025000000000001,
+        "deeplift": 0.5108333333333334,
+        "random_control": 0.505
+      }
+    },
+    "dice_genetic": {
+      "k=5": {
+        "ism": 0.615,
+        "deeplift": 0.6516666666666666,
+        "random_control": 0.5833333333333334
+      },
+      "k=10": {
+        "ism": 0.6083333333333333,
+        "deeplift": 0.6224999999999999,
+        "random_control": 0.6058333333333332
+      }
+    },
+    "greedy": {
+      "k=5": {
+        "ism": 0.3033333333333334,
+        "deeplift": 0.20500000000000002,
+        "random_control": 0.09333333333333332
+      },
+      "k=10": {
+        "ism": 0.18500000000000003,
+        "deeplift": 0.1516666666666667,
+        "random_control": 0.09083333333333335
+      }
+    }
+  },
+  "necessity_sufficiency": {
+    "ISM": {
+      "k=5": {
+        "necessity": 0.8666666666666667,
+        "sufficiency": 0.0
+      },
+      "k=10": {
+        "necessity": 1.0,
+        "sufficiency": 0.03333333333333333
+      }
+    },
+    "DeepLIFT": {
+      "k=5": {
+        "necessity": 0.6666666666666666,
+        "sufficiency": 0.0
+      },
+      "k=10": {
+        "necessity": 1.0,
+        "sufficiency": 0.1
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# COMP 565 Fall 2026 RegExplain project.
+# These are the versions the project description was written and tested
+# against. dice-ml in particular changes behaviour across releases, and
+# Sections 4 and 6 of the PDF describe the pinned one.
+torch==2.14.1
+captum==0.9.0
+dice-ml==0.12
+memelite==0.5.0
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+matplotlib==3.10.9
+logomaker==0.8.7
+scipy==1.17.1
+ledidi==2.2.0

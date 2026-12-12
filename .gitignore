@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment (rebuild with: pip install -r requirements.txt)
+.venv/
+venv/
+
+# Tier 1 data file is distributed separately with the handout (see README);
+# the .meme and .json sidecars are committed.
+tier1_CTCF_K562.npz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

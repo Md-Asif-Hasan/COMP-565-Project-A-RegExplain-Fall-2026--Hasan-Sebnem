@@ -1,0 +1,21 @@
+=== Query #0 (Ledidi) ===
+query #0  edits=4  P(bound): 0.035 -> 0.985  second model: 0.967
+original  TGCAATGTATATTCAAATTATTGCTACTGTATTTACCGGGCCTATCG
+counterf  TGCAATGTATATTCTGATAAGTGCTACTGTATTTACCGGGCCTATCG
+edits                   ^^  ^ ^                          
+FIMO hit                [-----]                            at 42-49 (p=6.10e-05)
+
+=== Query #1 (Ledidi) ===
+query #1  edits=3  P(bound): 0.040 -> 0.953  second model: 0.977
+original  TTCTCGGGGGTAGAATTCTTGGGCTCAGGGTCACTTGTTTGGCTTCG
+counterf  TTCTCGGGGGTAGAATTCTTGTGATAAGGGTCACTTGTTTGGCTTCG
+edits                          ^ ^ ^                     
+FIMO hit                       [-----]                     at 49-56 (p=6.10e-05)
+
+=== Query #2 (Ledidi) ===
+query #2  edits=2  P(bound): 0.027 -> 0.984  second model: 0.992
+original  CCCAGCCAGTGGGGAACCTGGAAAGTAAATCCGGCGAGGAACCTACG
+counterf  CCCAGCCAGTGGGGAACCTGATAAGTAAATCCGGCGAGGAACCTACG
+edits                         ^^                         
+FIMO hit                    [-----]                        at 46-53 (p=6.10e-05)
+
